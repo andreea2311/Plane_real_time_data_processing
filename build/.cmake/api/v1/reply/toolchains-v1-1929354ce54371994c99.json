@@ -1,0 +1,104 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : {},
+				"path" : "C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/bin/riscv32-unknown-elf-gcc.exe",
+				"version" : ""
+			},
+			"language" : "ASM",
+			"sourceFileExtensions" : 
+			[
+				"s",
+				"S",
+				"asm"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc/riscv32-unknown-elf/15.1.0/include",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc/riscv32-unknown-elf/15.1.0/include-fixed",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/include"
+					],
+					"linkDirectories" : 
+					[
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc/riscv32-unknown-elf/15.1.0",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/lib"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : []
+				},
+				"path" : "C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/bin/riscv32-unknown-elf-gcc.exe",
+				"version" : "15.1.0"
+			},
+			"language" : "C",
+			"sourceFileExtensions" : 
+			[
+				"c",
+				"m"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/include/c++/15.1.0",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/include/c++/15.1.0/riscv32-unknown-elf",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/include/c++/15.1.0/backward",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc/riscv32-unknown-elf/15.1.0/include",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc/riscv32-unknown-elf/15.1.0/include-fixed",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/include"
+					],
+					"linkDirectories" : 
+					[
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc/riscv32-unknown-elf/15.1.0",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/lib/gcc",
+						"C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/riscv32-unknown-elf/lib"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : []
+				},
+				"path" : "C:/Users/andre/.pico-sdk/toolchain/RISCV_ZCB_RPI_2_2_0_3/bin/riscv32-unknown-elf-g++.exe",
+				"version" : "15.1.0"
+			},
+			"language" : "CXX",
+			"sourceFileExtensions" : 
+			[
+				"C",
+				"M",
+				"c++",
+				"cc",
+				"cpp",
+				"cxx",
+				"mm",
+				"mpp",
+				"CPP",
+				"ixx",
+				"cppm",
+				"ccm",
+				"cxxm",
+				"c++m"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}
